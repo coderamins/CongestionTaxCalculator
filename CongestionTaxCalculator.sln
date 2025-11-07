@@ -1,0 +1,53 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{5595D5B5-5022-48FD-879E-C354D1D5C1EF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CongestionTaxCalculator.Application", "src\CongestionTaxCalculator.Application\CongestionTaxCalculator.Application.csproj", "{9223706B-74EC-4A54-BA0C-CA800A235AB3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CongestionTaxCalculator.Domain", "src\CongestionTaxCalculator.Domain\CongestionTaxCalculator.Domain.csproj", "{20FB1893-7265-431A-9F52-96A91A82238A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CongestionTaxCalculator.Infrastructure", "src\CongestionTaxCalculator.Infrastructure\CongestionTaxCalculator.Infrastructure.csproj", "{8B742CDC-7EEC-4361-A112-E1F028AC4EC6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CongestionTaxCalculator.API", "CongestionTaxCalculator.API\CongestionTaxCalculator.API.csproj", "{35B8E92B-0302-46C1-8924-9BE1C635A633}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9223706B-74EC-4A54-BA0C-CA800A235AB3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9223706B-74EC-4A54-BA0C-CA800A235AB3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9223706B-74EC-4A54-BA0C-CA800A235AB3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9223706B-74EC-4A54-BA0C-CA800A235AB3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{20FB1893-7265-431A-9F52-96A91A82238A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{20FB1893-7265-431A-9F52-96A91A82238A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{20FB1893-7265-431A-9F52-96A91A82238A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{20FB1893-7265-431A-9F52-96A91A82238A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8B742CDC-7EEC-4361-A112-E1F028AC4EC6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8B742CDC-7EEC-4361-A112-E1F028AC4EC6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8B742CDC-7EEC-4361-A112-E1F028AC4EC6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8B742CDC-7EEC-4361-A112-E1F028AC4EC6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{35B8E92B-0302-46C1-8924-9BE1C635A633}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{35B8E92B-0302-46C1-8924-9BE1C635A633}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{35B8E92B-0302-46C1-8924-9BE1C635A633}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{35B8E92B-0302-46C1-8924-9BE1C635A633}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{9223706B-74EC-4A54-BA0C-CA800A235AB3} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{20FB1893-7265-431A-9F52-96A91A82238A} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{8B742CDC-7EEC-4361-A112-E1F028AC4EC6} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{35B8E92B-0302-46C1-8924-9BE1C635A633} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9CE2A3BB-19BA-4E36-93CD-7B7BB80AC6FA}
+	EndGlobalSection
+EndGlobal
